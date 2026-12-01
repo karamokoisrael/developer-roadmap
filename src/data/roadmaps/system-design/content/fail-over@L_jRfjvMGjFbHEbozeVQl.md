@@ -32,5 +32,6 @@ Disadvantages of Failover
 
 Visit the following resources to learn more:
 
+- [@video@Active-Active vs Active-Passive Cluster to Achieve High Availability in Scaling Systems](https://www.youtube.com/watch?v=d-Bfi5qywFo)
 - [@opensource@Fail Over](https://github.com/donnemartin/system-design-primer?tab=readme-ov-file#fail-over)
 - [@article@Active-Passive vs. Active-Active Failover](https://www.serverion.com/uncategorized/active-passive-vs-active-active-failover/)
